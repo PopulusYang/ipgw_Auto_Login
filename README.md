@@ -86,7 +86,7 @@
 
 ```json
 {
-  "username": "20235902",
+  "username": "你的学号/工资号",
   "password": "你的统一身份认证密码",
   ...
 }
@@ -137,7 +137,7 @@ sc start IpgwAutoLogin
 sc query IpgwAutoLogin
 sc stop IpgwAutoLogin
 sc start IpgwAutoLogin
-type D:\personal\ipgw\logs\ipgw.log
+type $IPGW_DIR$\ipgw.log
 ```
 
 卸载：双击 `uninstall-service.cmd` 或管理员终端执行 `IpgwAutoLogin.exe --uninstall`。
